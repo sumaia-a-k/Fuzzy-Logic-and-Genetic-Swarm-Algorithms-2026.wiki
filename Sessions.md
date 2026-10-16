@@ -1,0 +1,6 @@
+Welcome to the Fuzzy-Logic-and-Genetic-Swarm-Algorithms-2026 wiki!
+
+[Session 1 - chromosome representation and fitness.pdf](https://github.com/user-attachments/files/33578407/Session.1.-.chromosome.representation.and.fitness.pdf)
+
+[fitness_step_by_step.html](https://github.com/user-attachments/files/33578446/fitness_step_by_step.html)
+
