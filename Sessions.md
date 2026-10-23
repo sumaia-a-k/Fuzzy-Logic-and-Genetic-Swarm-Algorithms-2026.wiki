@@ -4,3 +4,7 @@ Welcome to the Fuzzy-Logic-and-Genetic-Swarm-Algorithms-2026 wiki!
 
 [fitness_step_by_step.html](https://github.com/user-attachments/files/33578446/fitness_step_by_step.html)
 
+[Session 2 - parent selection.pdf](https://github.com/user-attachments/files/33889946/Session.2.-.parent.selection.pdf)
+
+
+
