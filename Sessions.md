@@ -8,6 +8,11 @@ Welcome to the Fuzzy-Logic-and-Genetic-Swarm-Algorithms-2026 wiki!
 
 [Session 2 selection-labv5.html](https://github.com/user-attachments/files/33890010/Session.2.selection-labv5.html)
 
+[Session 3 - crossover.pdf](https://github.com/user-attachments/files/34177421/Session.3.-.crossover.pdf)
 
+[Session 3 - crossover-lab.html](https://github.com/user-attachments/files/34177445/Session.3.-.crossover-lab.html)
 
+[Session 3 - mutation.pdf](https://github.com/user-attachments/files/34177453/Session.3.-.mutation.pdf)
+
+[Session 3 - mutation-lab.html](https://github.com/user-attachments/files/34177469/Session.3.-.mutation-lab.html)
 
