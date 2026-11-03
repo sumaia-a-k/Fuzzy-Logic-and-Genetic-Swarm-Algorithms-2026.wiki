@@ -1,3 +1,5 @@
 [5_n_queens.md](https://github.com/user-attachments/files/34303928/5_n_queens.md)
 
 [7_hiking_backpack.md](https://github.com/user-attachments/files/34305997/7_hiking_backpack.md)
+
+[6_eid_dinner_table.md](https://github.com/user-attachments/files/34308928/6_eid_dinner_table.md)
