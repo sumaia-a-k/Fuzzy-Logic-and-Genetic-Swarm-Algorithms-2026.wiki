@@ -16,3 +16,7 @@ Welcome to the Fuzzy-Logic-and-Genetic-Swarm-Algorithms-2026 wiki!
 
 [Session 3 - mutation-lab.html](https://github.com/user-attachments/files/34177469/Session.3.-.mutation-lab.html)
 
+[Session 4 - survivor selection and stopping.pdf](https://github.com/user-attachments/files/34473658/Session.4.-.survivor.selection.and.stopping.pdf)
+
+[session 4- survivor-stop-lab.html](https://github.com/user-attachments/files/34473671/session.4-.survivor-stop-lab.html)
+
