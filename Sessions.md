@@ -33,8 +33,7 @@
 
 ### Intelligence Swarm Algorithms: Artificial Bee Colony (ABC)
 
-[Sesstion -6 ABC_Lecture_Bees_Algorithm_Version.pdf](https://github.com/user-attachments/files/34930858/Sesstion.-6.ABC_Lecture_Bees_Algorithm_Version.pdf)
+[Sesstion 6 -ABC_Lecture_Bees_Algorithm_Version.pdf](https://github.com/user-attachments/files/34930888/Sesstion.6.-ABC_Lecture_Bees_Algorithm_Version.pdf)
 
-
-[Session -6 ABC Karaboga version problems (optional) .pdf](https://github.com/user-attachments/files/34930862/Session.-6.ABC.Karaboga.version.problems.optional.pdf)
+[Session 6 - ABC Karaboga version problems (optional) .pdf](https://github.com/user-attachments/files/34930895/Session.6.-.ABC.Karaboga.version.problems.optional.pdf)
 
