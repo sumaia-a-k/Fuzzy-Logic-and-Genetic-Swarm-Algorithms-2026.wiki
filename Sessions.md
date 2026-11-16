@@ -25,7 +25,16 @@
 
 ------------------------------------------------------------------------
 
-### Intelligence Swarm Algorithms Ant colony optimization
+### Intelligence Swarm Algorithms: Ant Colony Optimization (ACO)
 
 [Session 5- ACO.pdf](https://github.com/user-attachments/files/34592073/Session.5-.ACO.pdf)
+
+------------------------------------------------------------------------
+
+### Intelligence Swarm Algorithms: Artificial Bee Colony (ABC)
+
+[Sesstion -6 ABC_Lecture_Bees_Algorithm_Version.pdf](https://github.com/user-attachments/files/34930858/Sesstion.-6.ABC_Lecture_Bees_Algorithm_Version.pdf)
+
+
+[Session -6 ABC Karaboga version problems (optional) .pdf](https://github.com/user-attachments/files/34930862/Session.-6.ABC.Karaboga.version.problems.optional.pdf)
 
