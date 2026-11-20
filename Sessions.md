@@ -37,3 +37,10 @@
 
 [Session 6 - ABC Karaboga version problems (optional) .pdf](https://github.com/user-attachments/files/34930895/Session.6.-.ABC.Karaboga.version.problems.optional.pdf)
 
+------------------------------------------------------------------------
+
+### Intelligence Swarm Algorithms: particle swarm optimization 
+
+[Session 7 - PSO.pdf](https://github.com/user-attachments/files/35183851/Session.7.-.PSO.pdf)
+
+
