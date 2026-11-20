@@ -39,7 +39,7 @@
 
 ------------------------------------------------------------------------
 
-### Intelligence Swarm Algorithms: particle swarm optimization 
+### Intelligence Swarm Algorithms: particle swarm optimization (PSO)
 
 [Session 7 - PSO.pdf](https://github.com/user-attachments/files/35183851/Session.7.-.PSO.pdf)
 
