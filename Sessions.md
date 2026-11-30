@@ -43,4 +43,12 @@
 
 [Session 7 - PSO.pdf](https://github.com/user-attachments/files/35183851/Session.7.-.PSO.pdf)
 
+------------------------------------------------------------------------
+
+### Fuzzy logic 
+
+[Session 8 - Fuzzy Logic lecture .pdf](https://github.com/user-attachments/files/35646870/Session.8.-.Fuzzy.Logic.lecture.pdf)
+
+[Session 8 - Fuzzy Logic Problem - Greenhouse Watering v2.pdf](https://github.com/user-attachments/files/35646874/Session.8.-.Fuzzy.Logic.Problem.-.Greenhouse.Watering.v2.pdf)
+
 
